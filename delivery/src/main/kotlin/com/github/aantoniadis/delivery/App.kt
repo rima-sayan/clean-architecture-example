@@ -8,7 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication
     "com.github.aantoniadis.dataproviders.db.jpa.config",
     "com.github.aantoniadis.delivery.rest.imp"
 ])
-class App
+open class App
 
 fun main(args: Array<String>) {
     SpringApplication.run(App::class.java, *args)

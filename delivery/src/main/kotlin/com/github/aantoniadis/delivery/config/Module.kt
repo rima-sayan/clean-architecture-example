@@ -12,23 +12,23 @@ import org.springframework.context.annotation.Bean
 import org.springframework.context.annotation.Configuration
 
 @Configuration
-class Module {
+open class Module {
     @Bean
-    fun productsResourceImp(
+    open fun productsResourceImp(
         useCaseExecutor: UseCaseExecutor,
         getProductByIdUseCase: GetProductByIdUseCase,
         createProductUseCase: CreateProductUseCase
     ) = ProductResourceImp(useCaseExecutor, getProductByIdUseCase, createProductUseCase)
 
     @Bean
-    fun useCaseExecutor() = UseCaseExecutorImp()
+    open fun useCaseExecutor() = UseCaseExecutorImp()
 
     @Bean
-    fun getProductByIdUseCase(productRepository: ProductRepository) = GetProductByIdUseCase(productRepository)
+    open fun getProductByIdUseCase(productRepository: ProductRepository) = GetProductByIdUseCase(productRepository)
 
     @Bean
-    fun createProductUseCase(productRepository: ProductRepository) = CreateProductUseCase(productRepository)
+    open fun createProductUseCase(productRepository: ProductRepository) = CreateProductUseCase(productRepository)
 
     @Bean
-    fun productRepository(dbProductRepository: DBProductRepository) = JpaProductRepository(dbProductRepository)
+    open fun productRepository(dbProductRepository: DBProductRepository) = JpaProductRepository(dbProductRepository)
 }

@@ -8,4 +8,4 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories
 @Configuration
 @EntityScan(basePackages = ["com.github.aantoniadis.dataproviders.db.jpa.entities"])
 @EnableJpaRepositories(basePackages = ["com.github.aantoniadis.dataproviders.db.jpa.repositories"])
-class DBConfig
+open class DBConfig
